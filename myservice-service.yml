@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: myservice
+  name: myservice-service
 spec:
   ports:
     - nodePort: 31280
